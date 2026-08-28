@@ -8,7 +8,7 @@ export const landingBrief = {
 } as const;
 
 export const landingHero = {
-  eyebrow: "The software that helps companies manage their software projects",
+  eyebrow: "The product lifecycle platform everyone on your team actually wants to use.",
   headline: "Own your software.",
   body:
     "Your product should not become a black box because someone else built it. Ask about it in the AI you already use; ST4CK brings the project context and boundaries behind the answer.",
