@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title description">
+  <title id="title">st4ck. Own your software.</title>
+  <desc id="description">st4ck. Own your software. The product lifecycle platform everyone on your team actually wants to use.</desc>
+  <defs>
+    <linearGradient id="og-background" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#18113D"/>
+      <stop offset="0.55" stop-color="#312E81"/>
+      <stop offset="1" stop-color="#0F172A"/>
+    </linearGradient>
+    <linearGradient id="og-panel" x1="695" y1="116" x2="1094" y2="509" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#7C3AED" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#2563EB" stop-opacity=".16"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#og-background)"/>
+  <g opacity=".18" stroke="#C4B5FD">
+    <path d="M0 92h1200M0 205h1200M0 318h1200M0 431h1200M0 544h1200"/>
+    <path d="M99 0v630M212 0v630M325 0v630M438 0v630M551 0v630M664 0v630M777 0v630M890 0v630M1003 0v630M1116 0v630"/>
+  </g>
+  <circle cx="1060" cy="105" r="270" fill="#7C3AED" opacity=".16"/>
+  <circle cx="774" cy="605" r="250" fill="#0EA5E9" opacity=".13"/>
+  <image href="image.png" x="72" y="74" width="88" height="88" preserveAspectRatio="xMidYMid meet"/>
+  <text x="184" y="132" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="68" font-weight="700" letter-spacing="-3">st4ck</text>
+  <text x="72" y="260" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="64" font-weight="700" letter-spacing="-3">Own your software.</text>
+  <text x="76" y="330" fill="#DDD6FE" font-family="Arial, Helvetica, sans-serif" font-size="27">The product lifecycle platform everyone</text>
+  <text x="76" y="372" fill="#DDD6FE" font-family="Arial, Helvetica, sans-serif" font-size="27">on your team actually wants to use.</text>
+  <g transform="translate(72 448)">
+    <rect width="190" height="54" rx="27" fill="#7C3AED"/>
+    <text x="27" y="35" fill="#FFFFFF" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="700">See. Ask. Act.</text>
+  </g>
+  <g transform="translate(730 102)">
+    <rect width="410" height="426" rx="34" fill="url(#og-panel)" stroke="#C4B5FD" stroke-opacity=".45" stroke-width="2"/>
+    <rect x="38" y="42" width="334" height="70" rx="16" fill="#0F172A" fill-opacity=".74"/>
+    <circle cx="72" cy="77" r="16" fill="#A78BFA"/>
+    <path d="M103 68h143M103 88h95" stroke="#EDE9FE" stroke-width="10" stroke-linecap="round" opacity=".92"/>
+    <rect x="38" y="138" width="158" height="116" rx="18" fill="#1E1B4B" stroke="#8B5CF6" stroke-width="2"/>
+    <path d="M66 175h102M66 203h74M66 231h94" stroke="#C4B5FD" stroke-width="10" stroke-linecap="round"/>
+    <rect x="218" y="138" width="154" height="116" rx="18" fill="#172554" stroke="#38BDF8" stroke-width="2"/>
+    <circle cx="258" cy="182" r="16" fill="#38BDF8"/>
+    <path d="M287 174h49M287 198h31" stroke="#BAE6FD" stroke-width="10" stroke-linecap="round"/>
+    <rect x="38" y="280" width="334" height="102" rx="18" fill="#0F172A" fill-opacity=".74"/>
+    <path d="M68 315h174M68 347h252" stroke="#F5F3FF" stroke-width="11" stroke-linecap="round"/>
+    <circle cx="333" cy="331" r="20" fill="#FBBF24"/>
+    <path d="m324 331 7 7 13-16" fill="none" stroke="#312E81" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+  </g>
+</svg>

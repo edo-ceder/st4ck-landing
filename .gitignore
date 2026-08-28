@@ -10,3 +10,9 @@ Thumbs.db
 
 # Logs
 *.log
+
+# Dependencies and generated output
+node_modules/
+dist/
+.vercel/
+*.tsbuildinfo
